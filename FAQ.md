@@ -1,7 +1,18 @@
-### I don't use the macOS calendar but have Google Calendar/Outlook/any other calendar. How I can use your app?
+### I don't use the macOS calendar but have Google Calendar/Outlook/any other calendar. How I can use this app?
 
 Follow this simple apple guide to integrate your calendar to macOS calendar:
 * [Add a calendar account](https://support.apple.com/guide/calendar/add-or-delete-calendar-accounts-icl4308d6701/mac)  from Apple Support Guides
+
+### I try to install this app but I have warnings from Apple and can't install/open.
+Apple isn't very friendly to software distributed outside of AppStore.
+This app is fully opensource and doesn't have any security issue.
+For installing it you need to:
+* Allow installing software outside of AppStore before installation
+* Allow opening the app from Preferences after installation
+
+Follow this official from Apple Support to do this:
+* [Safely open apps on your Mac](https://support.apple.com/en-us/HT202491)
+
 
 ### The application takes a long time to update calendar changes.
 
