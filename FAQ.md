@@ -1,5 +1,3 @@
-## FAQ
-
 ### I don't use the macOS calendar but have Google Calendar/Outlook/any other calendar. How I can use your app?
 
 Follow this simple apple guide to integrate your calendar to macOS calendar:
