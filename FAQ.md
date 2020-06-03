@@ -24,3 +24,9 @@ But you can change it manually if you need:
 ### Will there be an app for Windows?
 
 No. The application based on the macOS Calendar API which is not compatible with the Windows calendar.
+
+
+***
+
+### There is no question you are looking for?
+Please [add an issue](https://github.com/leits/MeetingBar/issues/new).
