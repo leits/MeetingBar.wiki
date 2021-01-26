@@ -3,9 +3,32 @@
 ## Version 3.0 (not released yet)
 
 #### New features
+* ⭐ Bookmarks ⭐
+     * Add meeting links as bookmarks and join them from the menu
+* Full control of the **app appearance**: 
+     * Customize icon, title, and time in the status bar
+     * Show event end time and icon in the menu
+     * Limitate event title length in the menu
+* Wider settings for **displaying events**. Configure pending events, all-day events, and events without guests.
+* Set the **custom link** for ad hoc meeting
+* Global shortcut to open the app
+* Chromium as an executable for Google Meet
+* Displaying alerts if notification disabled for warnings
+* Pretty render HTML description for events
 
-#### bugfixes
-*
+#### New integrations
+* Facetime scheme 
+* Telephone scheme
+* Zoom app links
+* Toutube links
+* TeamViewer meeting links
+
+
+#### Bugfixes
+* Fixed opening links twice on click
+* Fixed regex for self-hosted skype
+* Fixed regex for zoom
+* Fixed app icon for Big Sur 
 
 
 ## Version 2.0.5 
