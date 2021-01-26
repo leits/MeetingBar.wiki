@@ -10,17 +10,17 @@
      * Show event end time and icon in the menu
      * Limitate event title length in the menu
 * Wider settings for **displaying events**. Configure pending events, all-day events, and events without guests.
-* Set the **custom link** for ad hoc meeting
+* **Custom link** for ad hoc meeting
 * Global shortcut to open the app
 * Chromium as an executable for Google Meet
-* Displaying alerts if notification disabled for warnings
-* Pretty render HTML description for events
+* Showing alerts if notification disabled for warnings
+* Pretty rendering HTML description for events
 
 #### New integrations
-* Facetime scheme 
-* Telephone scheme
+* Facetime scheme links
+* Telephone scheme links
 * Zoom app links
-* Toutube links
+* Youtube links
 * TeamViewer meeting links
 
 
