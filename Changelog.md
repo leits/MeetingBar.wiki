@@ -12,7 +12,7 @@
 * Wider settings for **displaying events**. Configure pending events, all-day events, and events without guests.
 * **Custom link** for ad hoc meeting
 * Global shortcut to open the app
-* Chromium as an executable for Google Meet
+* Support new browsers as an executable for Google Meet: Chromium, Firefox, Edge, Brave, Vivaldi, and Opera.
 * Showing alerts if notification disabled for warnings
 * Pretty rendering HTML description for events
 
