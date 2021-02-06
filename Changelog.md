@@ -22,6 +22,8 @@
 * Zoom app links
 * Youtube links
 * TeamViewer meeting links
+* Google Meet Stream links
+* Vonage Meetings links
 
 
 #### Bugfixes
