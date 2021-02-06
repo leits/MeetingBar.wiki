@@ -17,13 +17,14 @@
 * Pretty rendering HTML description for events
 
 #### New integrations
-* Facetime scheme links
-* Telephone scheme links
-* Zoom app links
-* Youtube links
-* TeamViewer meeting links
-* Google Meet Stream links
-* Vonage Meetings links
+Recognize links for:
+* Facetime scheme
+* Telephone scheme
+* Zoom native app
+* Youtube
+* TeamViewer Meeting
+* Google Meet Stream
+* Vonage Meetings
 
 
 #### Bugfixes
