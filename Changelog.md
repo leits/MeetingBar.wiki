@@ -2,6 +2,8 @@
 
 ## Version 3.0
 
+* Patronage via In‑App Purchase
+
 #### New features
 * ⭐ Bookmarks ⭐
      * Add meeting links as bookmarks and join them from the menu
