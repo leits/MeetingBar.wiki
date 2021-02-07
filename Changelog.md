@@ -1,6 +1,6 @@
 # Changelog for Meetingbar
 
-## Version 3.0 (not released yet)
+## Version 3.0
 
 #### New features
 * ⭐ Bookmarks ⭐
