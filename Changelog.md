@@ -1,5 +1,13 @@
 # Changelog for Meetingbar
 
+## Version 3.1
+
+* Add Around integration
+* Hide show time under title option for Big Sure
+* Fix issues with service icons
+* Fix URLs for Firefox and Microsoft Edge 
+
+
 ## Version 3.0
 
 * Patronage via In‑App Purchase
