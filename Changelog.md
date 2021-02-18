@@ -1,5 +1,15 @@
 # Changelog for Meetingbar
 
+## Version 3.1.1
+
+Added Contact and GitHub buttons in Preferences
+
+Fixed:
+* Facebook Workplace links redirecting to Facebook profiles
+* Trimming special symbols at the beginning of event title
+* Text alignment issue in the menu while in 12 hr time
+* Excessive notification if next meeting is changed
+
 ## Version 3.1
 
 * Add Around integration
