@@ -1,5 +1,9 @@
 # Changelog for Meetingbar
 
+## Version 3.1.2
+
+ Fixed blurry image and text truncating in about section #192
+
 ## Version 3.1.1
 
 Added Contact and GitHub buttons in Preferences
