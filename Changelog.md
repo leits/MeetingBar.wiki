@@ -1,8 +1,18 @@
 # Changelog for Meetingbar
 
+
+## Version 3.2.0 (WIP)
+
+* Added setting to only show events starting in x minutes.
+* Recognize outlook safe links
+* Added Safari as a browser option.
+* New integrations: Discord, Jam, and Blackboard Collaborate.
+
+and small bug fixes
+
 ## Version 3.1.2
 
- Fixed blurry image and text truncating in about section #192
+ Fixed blurry image and text truncating in about section
 
 ## Version 3.1.1
 
