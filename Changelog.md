@@ -1,7 +1,11 @@
 # Changelog for Meetingbar
 
 
-## Version 3.2.0 (WIP)
+## Version 3.2.0
+
+Fixed showing the "What's New" at the first opening.
+
+## Version 3.2.0
 
 * Added setting to only show events starting in x minutes.
 * Recognize outlook safe links
