@@ -1,7 +1,7 @@
 # Changelog for Meetingbar
 
 
-## Version 3.2.0
+## Version 3.2.1
 
 Fixed showing the "What's New" at the first opening.
 
